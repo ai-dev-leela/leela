@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local configuration and runtime data
+.env
+backend/lost_found.db
+backend/lost_found.db-*
+backend/app/uploads/*
+!backend/app/uploads/.gitkeep
+
+# JavaScript
+frontend/node_modules/
+frontend/dist/
+
+# Editors and operating systems
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,9 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root { color: #20213b; background: #f7f5f0; font-synthesis: none; text-rendering: optimizeLegibility; }
+body { margin: 0; min-width: 320px; min-height: 100vh; }
+button, input, select, textarea { font: inherit; }
+::selection { background: #e5e3ff; }
+.soft-grid { background-image: radial-gradient(rgba(98,91,214,.12) 1px, transparent 1px); background-size: 19px 19px; }
